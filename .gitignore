@@ -1,0 +1,19 @@
+# Сборки и окружения
+build/
+dist/
+cpp/build/
+cpp/dist/
+venv/
+__pycache__/
+*.pyc
+*.pdb
+*.ilk
+*.obj
+*.lib
+*.exp
+*.exe
+
+# Пользовательские данные
+active_profile.txt
+profiles/*.json
+!profiles/default.json

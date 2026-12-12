@@ -1,0 +1,17 @@
+// SPDX-License-Identifier: MIT
+#pragma code_page(65001)
+#include <windows.h>
+#include "src/resources.h"
+
+CREATEPROCESS_MANIFEST_RESOURCE_ID RT_MANIFEST "OpenCrosshair.manifest"
+
+IDD_PROFILE_NAME DIALOGEX 0, 0, 224, 61
+STYLE DS_SETFONT | DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Новый профиль"
+FONT 9, "Segoe UI"
+BEGIN
+    LTEXT           "Имя профиля:", -1, 8, 9, 208, 10
+    EDITTEXT        IDC_PROFILE_NAME, 8, 21, 208, 13, ES_AUTOHSCROLL
+    DEFPUSHBUTTON   "Сохранить", IDOK, 105, 40, 54, 14
+    PUSHBUTTON      "Отмена", IDCANCEL, 164, 40, 52, 14
+END

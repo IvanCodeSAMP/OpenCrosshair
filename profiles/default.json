@@ -1,0 +1,22 @@
+{
+  "visible": true,
+  "style": "cross_dot",
+  "color": "#ffffff",
+  "outline_color": "#000000",
+  "opacity": 1.0,
+  "size": 10,
+  "thickness": 2,
+  "gap": 5,
+  "dot_size": 3,
+  "outline_width": 1,
+  "circle_radius": 24,
+  "circle_thickness": 2,
+  "monitor": 0,
+  "hotkeys": {
+    "toggle": "<f9>",
+    "open_settings": "<f10>",
+    "next_style": "<f11>",
+    "next_color": "<f12>",
+    "exit": "<ctrl>+<f12>"
+  }
+}
